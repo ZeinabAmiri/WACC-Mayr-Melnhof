@@ -1,0 +1,13 @@
+metric,value,unit
+base_wacc,7.65,percent
+low_scenario_wacc,6.87,percent
+high_scenario_wacc,8.45,percent
+median_unlevered_beta,0.6715,beta
+relevered_beta,0.8516,beta
+target_debt_to_equity,26.82,percent
+equity_weight,78.85,percent
+debt_weight,21.15,percent
+cost_of_equity,8.56,percent
+cost_of_debt_pre_tax,5.49,percent
+debt_tax_rate,22.2,percent
+incremental_equity_crp,0.73,percent
